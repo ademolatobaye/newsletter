@@ -1,0 +1,138 @@
+#parent{
+    position: absolute;
+    height: 100%;
+    width: 100%;
+    top: 0;
+    left: 0;
+    background-color: rgb(30, 30, 41);
+}
+body{
+    font-family: calibri;
+}
+#cont{
+    position: absolute;
+    height: 75%;
+    width: 45%;
+    background-color: white;
+    border-radius: 20px;
+    margin: 6%;
+    justify-self: center;
+}
+#left{
+    position: absolute;
+    height: 100%;
+    width: 55%;
+    top: 0;
+    left: 0;
+    border-radius: 20px 0px 0px 20px;
+    background-color: white;
+}
+#right{
+    position: absolute;
+    height: 90%;
+    width: 45%;
+    top: 5%;
+    right: 3%;
+    background-image: url(images/illustration-sign-up-desktop.svg);
+    background-size: cover;
+    border-radius: 20px;
+}
+#myform{
+    position: absolute;
+    margin: 11%;
+}
+#update{
+    font-size: 2.3em;
+    font-weight: 600;
+    color: rgb(5, 5, 32);
+}
+#join{
+    font-size: 0.8em;
+}
+img{
+    position: absolute;
+    height: 4.5%;
+}
+#product{
+    position: absolute;
+    left: 9%;
+    font-size: 0.8em;
+}
+#em{
+    font-size: 0.8em;
+    font-weight: 600;
+    color: rgb(5, 5, 32);
+}
+input{
+    padding: 10px;
+    width: 230px;
+    border: 1px solid gray;
+    outline: none;
+    border-radius: 5px;
+}
+input:hover{
+    background-color: aliceblue;
+    color: crimson;
+}
+a{
+    text-decoration: none;
+}
+button{
+    padding: 12px;
+    width: 250px;
+    border: 0;
+    outline: none;
+    border-radius: 5px;
+    color: white;
+    font-weight: bold;
+    font-size: 0.6em;
+    background-color: rgb(5, 5, 32);
+}
+button:hover{
+    background-color: crimson;
+    color: gray;
+}
+#error{
+    position: absolute;
+    color: red;
+    font-size: 0.6em;
+    margin-top: 2%;
+    right: 5%;
+    font-weight: bold;
+}
+#contmsg{
+    position: absolute;
+    height: 55%;
+    width: 27%;
+    margin: 11%;
+    justify-self: center;
+    background-color: white;
+    border-radius: 20px;
+}
+#image{
+    position: absolute;
+    height: 12%;
+    top: 7%;
+    left: 20%;
+}
+#thanks{
+    position: absolute;
+    top: 20%;
+    left: 20%;
+    font-size: 2.0em;
+    font-weight: 800;
+    color: rgb(5, 5, 32);
+}
+#confirmMsg{
+    position: absolute;
+    font-size: 0.7em;
+    color: black;
+    left: 20%;
+    top: 45%;
+}
+#dismiss{
+    position: absolute;
+    top: 60%;
+    left: 20%;
+}
+
